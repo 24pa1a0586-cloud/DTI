@@ -1,0 +1,132 @@
+/* 
+  Custom styles for CampusTruth 
+  Most styling is handled by Tailwind CSS classes.
+  This file is for global overrides and custom animations.
+*/
+
+:root {
+  --primary-gradient: linear-gradient(135deg, #4F46E5 0%, #7C3AED 100%);
+  --secondary-gradient: linear-gradient(135deg, #10B981 0%, #059669 100%);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F8FAFC; /* Slate 50 */
+  color: #1E293B; /* Slate 800 */
+}
+/* ===== iOS Liquid Glass Navbar ===== */
+
+.nav-wrapper{
+    position: fixed;
+    top: 16px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    z-index: 50;
+}
+
+/* floating glass navbar */
+
+.liquid-nav{
+    width: 95%;
+    max-width: 1100px;
+
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+
+    background: rgba(255,255,255,0.65);
+
+    border-radius: 9999px;   /* THIS creates pill shape */
+
+    border: 1px solid rgba(255,255,255,0.6);
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.1),
+        inset 0 1px 0 rgba(255,255,255,0.7);
+
+    padding: 6px 16px;   /* reduces height so pill looks correct */
+}
+
+/* nav link animation */
+
+.liquid-nav a{
+    transition: all 0.2s ease;
+
+}
+.liquid-nav:hover{
+    background: rgba(255,255,255,0.75);
+}
+
+.liquid-nav a:hover{
+    transform: translateY(-1px);
+}
+
+/* Glassmorphism utilities */
+.glass {
+  backdrop-filter: blur(12px);
+background: rgba(255,255,255,0.7);
+border-bottom: 1px solid rgba(255,255,255,0.4);
+}
+
+.glass-dark {
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Soft shadows */
+.shadow-soft {
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+}
+
+.shadow-soft-hover:hover {
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
+
+/* Gradients */
+.text-gradient {
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-gradient-primary {
+  background: var(--primary-gradient);
+}
+
+/* Animations */
+@keyframes fadeIn {
+0% {opacity:0; transform:translateY(20px);}
+100% {opacity:1; transform:translateY(0);}
+}
+
+.animate-fade-in {
+animation: fadeIn 0.8s ease forwards;
+}
+
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+ 
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1; 
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8; 
+}

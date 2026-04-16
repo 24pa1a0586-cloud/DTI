@@ -1,0 +1,115 @@
+[
+  { "name": "Indian Institute of Technology Tirupati", "location": "Tirupati, Andhra Pradesh", "emailDomain": "iittp.ac.in" },
+  { "name": "National Institute of Technology Andhra Pradesh", "location": "Tadepalligudem, Andhra Pradesh", "emailDomain": "nitandhra.ac.in" },
+  { "name": "Indian Institute of Petroleum and Energy", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "iipe.ac.in" },
+
+  { "name": "Andhra University College of Engineering", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "andhrauniversity.edu.in" },
+  { "name": "JNTU Kakinada University College of Engineering", "location": "Kakinada, Andhra Pradesh", "emailDomain": "jntuk.edu.in" },
+  { "name": "JNTUA College of Engineering", "location": "Anantapur, Andhra Pradesh", "emailDomain": "jntua.ac.in" },
+  { "name": "Sri Venkateswara University College of Engineering", "location": "Tirupati, Andhra Pradesh", "emailDomain": "svuniversity.edu.in" },
+
+  { "name": "KL University", "location": "Guntur, Andhra Pradesh", "emailDomain": "kluniversity.in" },
+  { "name": "GITAM University School of Technology", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "gitam.edu" },
+  { "name": "Vignan’s Foundation for Science Technology & Research", "location": "Guntur, Andhra Pradesh", "emailDomain": "vignan.ac.in" },
+  { "name": "SRM University AP", "location": "Amaravati, Andhra Pradesh", "emailDomain": "srmap.edu.in" },
+  { "name": "Amrita Vishwa Vidyapeetham Amaravati", "location": "Amaravati, Andhra Pradesh", "emailDomain": "amrita.edu" },
+
+  { "name": "Gayatri Vidya Parishad College of Engineering", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "gvpce.ac.in" },
+  { "name": "GVP College of Engineering for Women", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "gvpcew.ac.in" },
+  { "name": "Anil Neerukonda Institute of Technology & Sciences", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "anits.edu.in" },
+  { "name": "Raghu Engineering College", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "raghuenggcollege.com" },
+  { "name": "Raghu Institute of Technology", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "raghuenggcollege.com" },
+  { "name": "Avanthi Institute of Engineering & Technology", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "avanthienggcollege.ac.in" },
+  { "name": "Chaitanya Engineering College", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "cec.ac.in" },
+
+  { "name": "GMR Institute of Technology", "location": "Rajam, Andhra Pradesh", "emailDomain": "gmrit.edu.in" },
+  { "name": "MVGR College of Engineering", "location": "Vizianagaram, Andhra Pradesh", "emailDomain": "mvgrce.com" },
+  { "name": "Vignan’s Institute of Information Technology", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "vignaniit.edu.in" },
+
+  { "name": "Aditya Engineering College", "location": "East Godavari, Andhra Pradesh", "emailDomain": "aec.edu.in" },
+  { "name": "Aditya College of Engineering and Technology", "location": "East Godavari, Andhra Pradesh", "emailDomain": "acet.ac.in" },
+  { "name": "Pragati Engineering College", "location": "East Godavari, Andhra Pradesh", "emailDomain": "pragati.ac.in" },
+  { "name": "GIET Engineering College", "location": "Rajahmundry, Andhra Pradesh", "emailDomain": "giet.ac.in" },
+  { "name": "Rajamahendri Institute of Engineering and Technology", "location": "Rajahmundry, Andhra Pradesh", "emailDomain": "riet.edu.in" },
+
+  { "name": "Sri Vasavi Engineering College", "location": "Tadepalligudem, Andhra Pradesh", "emailDomain": "srivasaviengg.ac.in" },
+  { "name": "Vishnu Institute of Technology", "location": "Bhimavaram, Andhra Pradesh", "emailDomain": "vishnu.edu.in" },
+  { "name": "Shri Vishnu Engineering College for Women", "location": "Bhimavaram, Andhra Pradesh", "emailDomain": "svecw.edu.in" },
+  { "name": "Sasi Institute of Technology & Engineering", "location": "Tadepalligudem, Andhra Pradesh", "emailDomain": "sasi.ac.in" },
+
+  { "name": "Lakireddy Bali Reddy College of Engineering", "location": "Krishna, Andhra Pradesh", "emailDomain": "lbrce.ac.in" },
+  { "name": "Prasad V Potluri Siddhartha Institute of Technology", "location": "Vijayawada, Andhra Pradesh", "emailDomain": "pvpsiddhartha.ac.in" },
+  { "name": "Velagapudi Ramakrishna Siddhartha Engineering College", "location": "Vijayawada, Andhra Pradesh", "emailDomain": "vrsiddhartha.ac.in" },
+  { "name": "Vikas College of Engineering & Technology", "location": "Vijayawada, Andhra Pradesh", "emailDomain": "vikascollege.ac.in" },
+
+  { "name": "RVR & JC College of Engineering", "location": "Guntur, Andhra Pradesh", "emailDomain": "rvrjc.ac.in" },
+  { "name": "Narasaraopeta Engineering College", "location": "Guntur, Andhra Pradesh", "emailDomain": "nrtec.in" },
+  { "name": "KKR & KSR Institute of Technology and Sciences", "location": "Guntur, Andhra Pradesh", "emailDomain": "kitsguntur.ac.in" },
+  { "name": "Bapatla Engineering College", "location": "Bapatla, Andhra Pradesh", "emailDomain": "becbapatla.ac.in" },
+  { "name": "Chalapathi Institute of Technology", "location": "Guntur, Andhra Pradesh", "emailDomain": "chalapathiengg.ac.in" },
+
+  { "name": "Sri Mittapalli College of Engineering", "location": "Guntur, Andhra Pradesh", "emailDomain": "smce.ac.in" },
+  { "name": "Vignan’s Lara Institute of Technology", "location": "Guntur, Andhra Pradesh", "emailDomain": "vignanlara.ac.in" },
+
+  { "name": "SRKR Engineering College", "location": "Bhimavaram, Andhra Pradesh", "emailDomain": "srkr.ac.in" },
+  { "name": "DNR College of Engineering and Technology", "location": "Bhimavaram, Andhra Pradesh", "emailDomain": "dnrcet.edu.in" },
+
+  { "name": "Sir C R Reddy College of Engineering", "location": "Eluru, Andhra Pradesh", "emailDomain": "sircrrengg.ac.in" },
+  { "name": "Ramachandra College of Engineering", "location": "Eluru, Andhra Pradesh", "emailDomain": "rcee.ac.in" },
+
+  { "name": "NBKR Institute of Science and Technology", "location": "Nellore, Andhra Pradesh", "emailDomain": "nbkrist.org" },
+  { "name": "Audisankara College of Engineering", "location": "Nellore, Andhra Pradesh", "emailDomain": "audisankara.ac.in" },
+  { "name": "Narayana Engineering College", "location": "Nellore, Andhra Pradesh", "emailDomain": "nec.edu.in" },
+
+  { "name": "Madanapalle Institute of Technology and Science", "location": "Chittoor, Andhra Pradesh", "emailDomain": "mits.ac.in" },
+  { "name": "SVCET Chittoor", "location": "Chittoor, Andhra Pradesh", "emailDomain": "svcet.net" },
+  { "name": "Annamacharya Institute of Technology and Sciences", "location": "Rajampet, Andhra Pradesh", "emailDomain": "aitsrajampet.ac.in" },
+  { "name": "SV College of Engineering", "location": "Tirupati, Andhra Pradesh", "emailDomain": "svce.ac.in" },
+
+  { "name": "Gokula Krishna College of Engineering", "location": "Sullurpet, Andhra Pradesh", "emailDomain": "gkce.ac.in" },
+  { "name": "Priyadarshini College of Engineering", "location": "Tirupati, Andhra Pradesh", "emailDomain": "priyadarshini.ac.in" },
+
+  { "name": "Sri Sivani College of Engineering", "location": "Srikakulam, Andhra Pradesh", "emailDomain": "sivani.ac.in" },
+  { "name": "VSM College of Engineering", "location": "Ramachandrapuram, Andhra Pradesh", "emailDomain": "vsm.edu.in" },
+
+  { "name": "ABR College of Engineering and Technology", "location": "Prakasam, Andhra Pradesh", "emailDomain": "abrcollege.ac.in" },
+  { "name": "Academy of Aviation Engineering & Technology", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "aaet.ac.in" },
+
+  { "name": "G Pulla Reddy Engineering College", "location": "Kurnool, Andhra Pradesh", "emailDomain": "gprec.ac.in" },
+  { "name": "Rajeev Gandhi Memorial College of Engineering and Technology", "location": "Nandyal, Andhra Pradesh", "emailDomain": "rgmcet.edu.in" },
+
+  { "name": "Santhiram Engineering College", "location": "Nandyal, Andhra Pradesh", "emailDomain": "santhiram.edu.in" },
+  { "name": "Brindavan Institute of Technology and Science", "location": "Kurnool, Andhra Pradesh", "emailDomain": "bitskurnool.ac.in" },
+
+  { "name": "Intell Engineering College", "location": "Anantapur, Andhra Pradesh", "emailDomain": "intellengg.com" },
+  { "name": "Anantha Lakshmi Institute of Technology & Sciences", "location": "Anantapur, Andhra Pradesh", "emailDomain": "alits.ac.in" },
+
+  { "name": "Srinivasa Ramanujan Institute of Technology", "location": "Anantapur, Andhra Pradesh", "emailDomain": "srit.ac.in" },
+  { "name": "Chiranjeevi Reddy Institute of Engineering and Technology", "location": "Anantapur, Andhra Pradesh", "emailDomain": "criet.ac.in" },
+
+  { "name": "Yogi Vemana University College of Engineering", "location": "Kadapa, Andhra Pradesh", "emailDomain": "yvu.edu.in" },
+  { "name": "Annamacharya Institute of Technology and Sciences Kadapa", "location": "Kadapa, Andhra Pradesh", "emailDomain": "aitskadapa.ac.in" },
+
+  { "name": "Siddhartha Institute of Engineering and Technology", "location": "Puttur, Andhra Pradesh", "emailDomain": "siddhartha.ac.in" },
+
+  { "name": "QIS College of Engineering and Technology", "location": "Ongole, Andhra Pradesh", "emailDomain": "qiscet.edu.in" },
+  { "name": "Pace Institute of Technology and Sciences", "location": "Ongole, Andhra Pradesh", "emailDomain": "pace.ac.in" },
+
+  { "name": "Rise Krishna Sai Prakasam Group of Institutions", "location": "Ongole, Andhra Pradesh", "emailDomain": "risegroup.ac.in" },
+
+  { "name": "Swarnandhra College of Engineering & Technology", "location": "West Godavari, Andhra Pradesh", "emailDomain": "swarnandhra.ac.in" },
+
+  { "name": "Nova College of Engineering and Technology", "location": "Eluru, Andhra Pradesh", "emailDomain": "novacollege.ac.in" },
+
+  { "name": "Helapuri Institute of Technology and Science", "location": "Eluru, Andhra Pradesh", "emailDomain": "hits.ac.in" },
+
+  { "name": "Visakha Institute of Engineering & Technology", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "viet.ac.in" },
+
+  { "name": "Sanketika Institute of Technology and Management", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "sanketikacollege.com" },
+
+  { "name": "Alwar School of Engineering & Technology", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "alwarcollege.com" },
+
+  { "name": "Wellfare Institute of Science Technology and Management", "location": "Visakhapatnam, Andhra Pradesh", "emailDomain": "wistm.ac.in" },
+
+  { "name": "Andhra Loyola Institute of Engineering and Technology", "location": "Vijayawada, Andhra Pradesh", "emailDomain": "andhraloyola.edu.in" }
+]
